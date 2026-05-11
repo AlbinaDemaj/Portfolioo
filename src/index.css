@@ -2,18 +2,62 @@
 @tailwind components;
 @tailwind utilities;
 
-@keyframes fadeInUp {
-    0% {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateY(0);
-    }
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0B0F19;
+  font-family: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes skills-slide {
+  from {
+    transform: translateX(0);
   }
-  
-  .fade-in-up {
-    animation: fadeInUp 0.8s ease-out both;
+  to {
+    transform: translateX(-50%);
   }
-  
+}
+
+@keyframes skills-slide-reverse {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-skills-slide {
+  animation: skills-slide 28s linear infinite;
+}
+
+.animate-skills-slide-reverse {
+  animation: skills-slide-reverse 32s linear infinite;
+}
+
+.animate-skills-slide:hover,
+.animate-skills-slide-reverse:hover {
+  animation-play-state: paused;
+}
+
+@keyframes projectFade {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-projectFade {
+  animation: projectFade 0.75s ease both;
+}
