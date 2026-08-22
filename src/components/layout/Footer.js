@@ -1,57 +1,81 @@
-import { FiGithub, FiLinkedin, FiArrowUpRight } from "react-icons/fi";
+import { FiArrowUp, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 
-const Footer = () => {
-  return (
-    <footer className="bg-[#F6FBF8] px-6 py-12">
-      <div className="mx-auto max-w-7xl">
-        <div className="flex flex-col gap-8 border-t border-[#DDEFE5] pt-10 md:flex-row md:items-center md:justify-between">
-          <div>
-            <h3 className="text-2xl font-black tracking-[-0.04em] text-[#081C15]">
-              Albina Demaj
-            </h3>
+const navLinks = [
+  { name: "About", href: "#about" },
+  { name: "Work", href: "#projects" },
+  { name: "Skills", href: "#skills" },
+  { name: "Journey", href: "#journey" },
+  { name: "Contact", href: "#contact" },
+];
 
-            <p className="mt-2 max-w-xl text-sm leading-6 text-[#52796F]">
-              Full-Stack Developer focused on React, Laravel, dashboards and
-              clean digital products.
-            </p>
-          </div>
+const socials = [
+  { Icon: FiGithub, href: "https://github.com/albinademaj", label: "GitHub" },
+  {
+    Icon: FiLinkedin,
+    href: "https://www.linkedin.com/in/albina-demaj-881293300/",
+    label: "LinkedIn",
+  },
+  { Icon: FiMail, href: "mailto:demajalbina3@gmail.com", label: "Email" },
+];
 
-          <div className="flex flex-wrap items-center gap-3">
-            <a
-              href="#contact"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#1B4332] px-5 py-3 text-sm font-bold text-white transition-all duration-300 hover:bg-[#2D6A4F]"
-            >
-              Contact
-              <FiArrowUpRight className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+const Footer = () => (
+  <footer className="relative overflow-hidden border-t border-cream/10 bg-ink px-5 py-14 sm:px-8">
+    <div className="shell">
+      <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
+        <div className="max-w-sm">
+          <a href="#home" className="display text-2xl text-cream">
+            Albina<span className="text-sage">.</span>
+          </a>
 
-            <a
-              href="https://github.com/albinademaj"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDEFE5] bg-white text-[#1B4332] transition-all duration-300 hover:bg-[#D8F3DC]"
-            >
-              <FiGithub />
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/albina-demaj-881293300/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDEFE5] bg-white text-[#1B4332] transition-all duration-300 hover:bg-[#D8F3DC]"
-            >
-              <FiLinkedin />
-            </a>
-          </div>
+          <p className="mt-4 text-sm leading-7 text-cream/45">
+            Full-stack developer working with React, Laravel and everything
+            needed to turn an idea into a product that ships.
+          </p>
         </div>
 
-        <div className="mt-8 flex flex-col gap-3 text-sm text-[#52796F] md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} Albina Demaj. All rights reserved.</p>
-          <p>Built with React & Tailwind CSS.</p>
+        <nav className="flex flex-wrap gap-x-8 gap-y-3">
+          {navLinks.map((link) => (
+            <a
+              key={link.name}
+              href={link.href}
+              className="link-underline text-sm text-cream/55 transition-colors hover:text-mint"
+            >
+              {link.name}
+            </a>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-3">
+          {socials.map(({ Icon, href, label }) => (
+            <a
+              key={label}
+              href={href}
+              target={href.startsWith("http") ? "_blank" : undefined}
+              rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+              aria-label={label}
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/10 text-cream/60 transition duration-300 hover:-translate-y-1 hover:border-mint/40 hover:text-mint"
+            >
+              <Icon />
+            </a>
+          ))}
         </div>
       </div>
-    </footer>
-  );
-};
+
+      <div className="mt-12 flex flex-col gap-4 border-t border-cream/10 pt-7 text-[12.5px] text-cream/35 sm:flex-row sm:items-center sm:justify-between">
+        <p>© {new Date().getFullYear()} Albina Demaj — All rights reserved.</p>
+
+        <p className="font-mono">Designed &amp; built with React + Tailwind</p>
+
+        <a
+          href="#home"
+          className="inline-flex items-center gap-2 transition-colors hover:text-mint"
+        >
+          Back to top
+          <FiArrowUp />
+        </a>
+      </div>
+    </div>
+  </footer>
+);
 
 export default Footer;
