@@ -1,49 +1,39 @@
-import {
-  FaReact,
-  FaHtml5,
-  FaCss3Alt,
-  FaJs,
-  FaPhp,
-  FaFigma,
-} from "react-icons/fa";
-import {
-  SiTailwindcss,
-  SiBootstrap,
-  SiLaravel,
-  SiMysql,
-  SiVite,
-  SiGit,
-} from "react-icons/si";
-
 export const skillGroups = [
   {
-    title: "Front-End",
-    caption: "Interfaces people actually enjoy using.",
-    items: ["React", "JavaScript", "Tailwind CSS", "HTML5", "CSS3", "Bootstrap"],
+    index: "01",
+    title: "Interfaces",
+    caption: "Products people enjoy using, on every screen size.",
+    items: ["React 19", "TypeScript", "JavaScript", "Tailwind CSS", "Framer Motion", "Inertia", "React Native · Expo"],
   },
   {
-    title: "Back-End",
-    caption: "Structure, data and logic that hold up.",
-    items: ["Laravel", "PHP", "MySQL", "REST APIs", "Auth & Roles", "Eloquent"],
+    index: "02",
+    title: "Systems",
+    caption: "Data, logic and APIs that stay predictable as they grow.",
+    items: ["Laravel", "PHP", "Node · Express", "Python", "MySQL", "SQLite", "REST APIs", "Multi-tenancy"],
   },
   {
-    title: "Craft & Tools",
-    caption: "How the work gets shipped.",
-    items: ["Git & GitHub", "Vite", "Figma", "UI/UX", "Responsive Design", "Agile"],
+    index: "03",
+    title: "Intelligence",
+    caption: "AI that is useful, honest about its sources and costed.",
+    items: ["Claude API", "OpenAI API", "RAG pipelines", "Prompt design", "Usage credits & billing"],
+  },
+  {
+    index: "04",
+    title: "Craft",
+    caption: "How the work gets designed, tested and shipped.",
+    items: ["Figma", "UI / UX", "Playwright", "Git & GitHub", "Vite", "Agile · Scrum", "i18n (SQ · EN · DE)"],
   },
 ];
 
-export const skillMarquee = [
-  { icon: FaReact, name: "React" },
-  { icon: SiLaravel, name: "Laravel" },
-  { icon: FaJs, name: "JavaScript" },
-  { icon: SiTailwindcss, name: "Tailwind" },
-  { icon: SiMysql, name: "MySQL" },
-  { icon: FaPhp, name: "PHP" },
-  { icon: FaHtml5, name: "HTML5" },
-  { icon: FaCss3Alt, name: "CSS3" },
-  { icon: SiBootstrap, name: "Bootstrap" },
-  { icon: SiVite, name: "Vite" },
-  { icon: SiGit, name: "Git" },
-  { icon: FaFigma, name: "Figma" },
+export const marqueeWords = [
+  "React",
+  "Laravel",
+  "Node",
+  "AI products",
+  "Dashboards",
+  "SaaS",
+  "TypeScript",
+  "Tailwind",
+  "Python",
+  "Mobile apps",
 ];

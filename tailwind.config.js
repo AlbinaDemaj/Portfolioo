@@ -4,54 +4,47 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: "#04120C",
-        forest: "#08251A",
-        pine: "#0E3B29",
-        moss: "#2D6A4F",
-        sage: "#52B788",
-        mint: "#95D5B2",
-        frost: "#D8F3DC",
-        cream: "#F8F7F2",
-        bone: "#EFEDE3",
-        stone: "#6B7F74",
+        void: "#09090A",
+        coal: "#111113",
+        ash: "#1A1A1D",
+        smoke: "#2A2A2E",
+        paper: "#F2EFE9",
+        mute: "#8E8B85",
+        ember: "#FF5B37",
+        flare: "#FF8A5C",
+        lilac: "#8B7BFF",
       },
       fontFamily: {
-        display: ["Fraunces", "Georgia", "serif"],
-        sans: ["Inter", "system-ui", "sans-serif"],
-        mono: ["'JetBrains Mono'", "ui-monospace", "monospace"],
+        display: ["'Bricolage Grotesque'", "system-ui", "sans-serif"],
+        serif: ["'Instrument Serif'", "Georgia", "serif"],
+        sans: ["Geist", "Inter", "system-ui", "sans-serif"],
+        mono: ["'Geist Mono'", "ui-monospace", "monospace"],
       },
       letterSpacing: {
-        tightest: "-0.055em",
-      },
-      boxShadow: {
-        lift: "0 30px 80px -30px rgba(4, 18, 12, 0.35)",
-        glow: "0 0 60px -10px rgba(82, 183, 136, 0.55)",
+        tightest: "-0.06em",
       },
       keyframes: {
         marquee: {
           from: { transform: "translateX(0)" },
           to: { transform: "translateX(-50%)" },
         },
-        floaty: {
-          "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-14px)" },
+        "marquee-rev": {
+          from: { transform: "translateX(-50%)" },
+          to: { transform: "translateX(0)" },
         },
-        shimmer: {
-          "0%": { backgroundPosition: "-200% 0" },
-          "100%": { backgroundPosition: "200% 0" },
+        blink: {
+          "0%, 100%": { opacity: "1" },
+          "50%": { opacity: "0.25" },
         },
-        pulseRing: {
-          "0%": { transform: "scale(0.9)", opacity: "0.7" },
-          "70%": { transform: "scale(1.6)", opacity: "0" },
-          "100%": { transform: "scale(1.6)", opacity: "0" },
+        spin: {
+          to: { transform: "rotate(360deg)" },
         },
       },
       animation: {
-        marquee: "marquee 40s linear infinite",
-        "marquee-slow": "marquee 60s linear infinite",
-        floaty: "floaty 7s ease-in-out infinite",
-        shimmer: "shimmer 6s linear infinite",
-        "pulse-ring": "pulseRing 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite",
+        marquee: "marquee 38s linear infinite",
+        "marquee-rev": "marquee-rev 42s linear infinite",
+        blink: "blink 1.6s ease-in-out infinite",
+        "spin-slow": "spin 18s linear infinite",
       },
     },
   },

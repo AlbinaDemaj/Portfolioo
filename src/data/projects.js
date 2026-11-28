@@ -1,48 +1,95 @@
-export const projects = [
+/*
+ * Featured projects get a full cinematic panel in the horizontal "Selected work"
+ * reel. Everything else lives in the archive list below it.
+ */
+export const featured = [
   {
+    slug: "prezenca",
+    title: "Prezenca",
+    category: "Attendance & Operations SaaS",
+    year: "2026",
+    role: "Product, full-stack & design",
+    tint: "#6366F1",
+    description:
+      "A multi-tenant SaaS that runs a business's day: geofenced GPS check-ins, Wi-Fi and network verification through a Python agent, leave requests, shift coverage, security incidents and an AI assistant that explains the numbers.",
+    highlights: [
+      "GPS geofences & network-verified check-in",
+      "Python network agent with offline queue",
+      "Starter → Enterprise plans, SQ / EN",
+    ],
+    tech: ["React 19", "Vite", "Tailwind 4", "Node · Express", "SQLite", "Python", "Leaflet"],
+    image: "/projects/prezenca.webp",
+    link: null,
+  },
+  {
+    slug: "mediapulse",
+    title: "MediaPulse",
+    category: "AI Social Analytics",
+    year: "2026",
+    role: "Product, full-stack & AI",
+    tint: "#7C5CFF",
+    description:
+      "Analytics for Instagram and Facebook that reads an account's real history, explains what changed and what to do next. Its Content Advisor scores a draft before it goes out, and every recommendation shows the evidence behind it.",
+    highlights: [
+      "AI Content Advisor with readiness score",
+      "Best time to post, from your own data",
+      "Web + iOS / Android app · EN · SQ · DE",
+    ],
+    tech: ["Laravel", "React", "Inertia", "Tailwind", "Claude AI", "Expo", "Paddle"],
+    image: "/projects/mediapulse.webp",
+    link: null,
+  },
+  {
+    slug: "eventetsot",
     title: "EventetSot",
     category: "Event Platform",
     year: "2025",
-    featured: true,
-    tags: ["Full-Stack"],
-    tech: ["React", "Tailwind", "Laravel", "MySQL"],
+    role: "Front-end rebuild",
+    tint: "#FF5B37",
     description:
-      "A modern event platform rebuilt with React and Tailwind on top of existing Laravel logic — ticketing, organiser tools and a user panel that finally feels fast.",
+      "A modern event platform rebuilt with React and Tailwind on top of existing Laravel logic: ticketing, organiser tools and a user panel that finally feels fast.",
+    highlights: ["Ticketing & organiser tools", "React rebuild over Laravel", "Responsive user panel"],
+    tech: ["React", "Tailwind", "Laravel", "MySQL"],
     image: "/projects/eventetsot.webp",
     link: null,
   },
   {
+    slug: "beauty-system",
     title: "Beauty System",
     category: "Management Dashboard",
     year: "2025",
-    featured: true,
-    tags: ["Full-Stack", "Dashboards"],
-    tech: ["Laravel", "React", "Tailwind", "MySQL"],
+    role: "Full-stack",
+    tint: "#E8A87C",
     description:
-      "A salon management dashboard: appointments, client records and reporting wrapped in a calm, luxury interface.",
+      "A salon management dashboard with appointments, client records and reporting, wrapped in a calm, luxury interface.",
+    highlights: ["Appointments & client records", "Reporting dashboard", "Role-based access"],
+    tech: ["Laravel", "React", "Tailwind", "MySQL"],
     image: "/projects/beauty-system.webp",
     link: null,
   },
   {
+    slug: "growcast",
     title: "GrowCast",
     category: "AI Agriculture App",
     year: "2025",
-    featured: false,
-    tags: ["Full-Stack"],
-    tech: ["React", "Laravel", "AI"],
+    role: "Full-stack",
+    tint: "#4ADE80",
     description:
       "Weather data and AI predictions combined to help farmers decide when to plant, water and harvest.",
+    highlights: ["Weather + AI predictions", "Planting & harvest guidance", "Farmer-first UX"],
+    tech: ["React", "Laravel", "AI"],
     image: "/projects/growcast.webp",
     link: null,
   },
+];
+
+export const archive = [
   {
     title: "Traquiva",
     category: "Platform Experience",
     year: "2025",
     tags: ["Dashboards"],
     tech: ["Community", "Admin", "Product"],
-    description:
-      "Beta testing, dashboard feedback and community experience work on a live product platform.",
     image: "/projects/traquiva.webp",
     link: "https://traquiva.com/",
   },
@@ -52,8 +99,6 @@ export const projects = [
     year: "2024",
     tags: ["Front-End"],
     tech: ["React", "Tailwind"],
-    description:
-      "A skincare storefront with an elegant browsing and shopping experience.",
     image: "/projects/glowly.webp",
     link: "https://glowinga.netlify.app/",
   },
@@ -63,8 +108,6 @@ export const projects = [
     year: "2024",
     tags: ["Front-End"],
     tech: ["React", "Tailwind"],
-    description:
-      "A coffee ordering site built around a warm, responsive interface.",
     image: "/projects/coffee-shop.webp",
     link: "https://startling-entremet-906389.netlify.app/",
   },
@@ -74,8 +117,6 @@ export const projects = [
     year: "2024",
     tags: ["Front-End"],
     tech: ["HTML", "CSS", "JavaScript"],
-    description:
-      "An editorial website for a flower atelier, built around its bouquet showcase.",
     image: "/projects/fflower-atelier.webp",
     link: "https://albinademaj.github.io/fflower-atlier/",
   },
@@ -85,8 +126,6 @@ export const projects = [
     year: "2024",
     tags: ["Front-End"],
     tech: ["HTML", "Tailwind"],
-    description:
-      "A restaurant site with modern responsive sections and a clean menu layout.",
     image: "/projects/restaurant.webp",
     link: "https://albinademaj.github.io/RESTAUR/",
   },
@@ -96,8 +135,6 @@ export const projects = [
     year: "2023",
     tags: ["Front-End"],
     tech: ["Bootstrap", "JavaScript"],
-    description:
-      "A recipe library with categorised meals and quick, simple browsing.",
     image: "/projects/tastybite.webp",
     link: "https://albinademaj.github.io/TastyBite/",
   },
@@ -107,8 +144,6 @@ export const projects = [
     year: "2023",
     tags: ["Front-End"],
     tech: ["HTML", "CSS"],
-    description:
-      "A hospitality website showcasing rooms, services and booking information.",
     image: "/projects/riorelax.webp",
     link: "https://albinademaj.github.io/RioRelax/",
   },
@@ -118,8 +153,6 @@ export const projects = [
     year: "2023",
     tags: ["Front-End"],
     tech: ["HTML", "CSS", "JavaScript"],
-    description:
-      "An e-commerce layout with product listings and a fully responsive grid.",
     image: "/projects/mixtas.webp",
     link: "https://albinademaj.github.io/Mixtas/",
   },
@@ -129,8 +162,6 @@ export const projects = [
     year: "2023",
     tags: ["Front-End"],
     tech: ["HTML", "CSS"],
-    description:
-      "An elegant flower shop concept with premium, editorial sections.",
     image: "/projects/petalio.webp",
     link: null,
   },
@@ -140,8 +171,6 @@ export const projects = [
     year: "2023",
     tags: ["Front-End"],
     tech: ["HTML", "CSS"],
-    description:
-      "A pet adoption and shop website designed for easy, friendly browsing.",
     image: "/projects/petshop.webp",
     link: null,
   },
@@ -151,11 +180,9 @@ export const projects = [
     year: "2023",
     tags: ["Front-End"],
     tech: ["HTML", "CSS"],
-    description:
-      "An automotive service website with a bold, modern layout.",
     image: "/projects/garage.webp",
     link: null,
   },
 ];
 
-export const projectFilters = ["All", "Full-Stack", "Dashboards", "Front-End"];
+export const archiveFilters = ["All", "Front-End", "Dashboards"];

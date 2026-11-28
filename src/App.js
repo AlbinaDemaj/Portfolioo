@@ -1,49 +1,62 @@
-import { useEffect, useState } from "react";
-import { AnimatePresence } from "framer-motion";
+import { useCallback, useEffect, useState } from "react";
+import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 
-import Navbar from "./components/layout/Navbar";
-import Footer from "./components/layout/Footer";
-import Hero from "./components/sections/Hero";
-import About from "./components/sections/About";
-import Projects from "./components/Projects";
-import Skills from "./components/sections/Skills";
-import Journey from "./components/sections/Journey";
-import Contact from "./components/sections/Contact";
 import Preloader from "./components/Preloader";
-import ScrollProgress from "./components/ui/ScrollProgress";
-import BackToTop from "./components/ui/BackToTop";
+import Cursor from "./components/fx/Cursor";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Marquee from "./components/Marquee";
+import About from "./components/About";
+import Work from "./components/Work";
+import Archive from "./components/Archive";
+import Skills from "./components/Skills";
+import Journey from "./components/Journey";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
+
+const ScrollProgress = () => {
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 30 });
+  return (
+    <motion.div
+      aria-hidden
+      className="fixed inset-x-0 top-0 z-[55] h-[2px] origin-left bg-ember"
+      style={{ scaleX }}
+    />
+  );
+};
 
 function App() {
   const [loading, setLoading] = useState(true);
+  const done = useCallback(() => setLoading(false), []);
 
-  /* Hold the scroll position while the intro curtain is up. */
+  /* Hold the page still while the intro curtain is up. */
   useEffect(() => {
     document.body.style.overflow = loading ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
+    if (loading) window.scrollTo(0, 0);
   }, [loading]);
 
   return (
     <>
-      <AnimatePresence>
-        {loading && <Preloader onDone={() => setLoading(false)} />}
-      </AnimatePresence>
+      <AnimatePresence>{loading && <Preloader onDone={done} />}</AnimatePresence>
 
+      <div className="grain" aria-hidden />
+      <Cursor />
       <ScrollProgress />
-      <Navbar />
+      <Navbar ready={!loading} />
 
-      <main className="relative bg-ink">
-        <Hero />
+      <main className="overflow-x-clip">
+        <Hero ready={!loading} />
+        <Marquee />
+        <Work />
+        <Archive />
         <About />
-        <Projects />
         <Skills />
         <Journey />
         <Contact />
       </main>
 
       <Footer />
-      <BackToTop />
     </>
   );
 }
