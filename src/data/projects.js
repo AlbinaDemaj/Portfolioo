@@ -99,7 +99,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/dermacare.webp",
+    image: "/projects/dermacare-2026.webp",
     link: "https://albinademaj.github.io/DERMACARE/",
   },
   {
@@ -108,7 +108,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/glowly.webp",
+    image: "/projects/glowly-2026.webp",
     link: "https://albinademaj.github.io/Glowly/",
   },
   {
@@ -117,7 +117,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/coffee-shop.webp",
+    image: "/projects/coffee-shop-2026.webp",
     link: "https://albinademaj.github.io/CoffeeShop/",
   },
   {
@@ -126,7 +126,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/restaurant.webp",
+    image: "/projects/restaurant-2026.webp",
     link: "https://albinademaj.github.io/RESTAUR/",
   },
   {
@@ -135,7 +135,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/riorelax.webp",
+    image: "/projects/riorelax-2026.webp",
     link: "https://albinademaj.github.io/RioRelax/",
   },
   {
@@ -144,7 +144,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/mixtas.webp",
+    image: "/projects/mixtas-2026.webp",
     link: "https://albinademaj.github.io/Mixtas/",
   },
   {
@@ -153,7 +153,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/fflower-atelier.webp",
+    image: "/projects/fflower-atelier-2026.webp",
     link: "https://albinademaj.github.io/fflower-atlier/",
   },
   {
@@ -162,7 +162,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Vite", "Tailwind"],
-    image: "/projects/petshop.webp",
+    image: "/projects/petshop-2026.webp",
     link: "https://albinademaj.github.io/CozyHouse/",
   },
   {
@@ -171,7 +171,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps"],
     tech: ["React", "Vite", "TheMealDB API"],
-    image: "/projects/tastybite.webp",
+    image: "/projects/tastybite-2026.webp",
     link: "https://albinademaj.github.io/TastyBite/",
   },
   {
