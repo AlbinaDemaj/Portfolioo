@@ -31,7 +31,7 @@ const Archive = () => {
             <h3 className="font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
               The archive <span className="font-mono text-base align-top text-paper/40">({archive.length})</span>
             </h3>
-            <p className="mt-2 text-paper/50">Websites, storefronts and experiments from 2023 onward.</p>
+            <p className="mt-2 text-paper/50">Complete web apps with booking, checkout and admin dashboards, plus a few early sites.</p>
           </Reveal>
           <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter archive">
             {archiveFilters.map((f) => (
