@@ -166,6 +166,15 @@ export const archive = [
     link: "https://albinademaj.github.io/CozyHouse/",
   },
   {
+    title: "Petalio",
+    category: "Live Florist Map & Ordering",
+    year: "2026",
+    tags: ["Web Apps", "Dashboards"],
+    tech: ["React", "Leaflet", "OpenStreetMap"],
+    image: "/projects/petalio-2026.webp",
+    link: "https://albinademaj.github.io/Petalio/",
+  },
+  {
     title: "TastyBite",
     category: "Recipes & Meal Planner",
     year: "2026",
@@ -173,15 +182,6 @@ export const archive = [
     tech: ["React", "Vite", "TheMealDB API"],
     image: "/projects/tastybite-2026.webp",
     link: "https://albinademaj.github.io/TastyBite/",
-  },
-  {
-    title: "Petalio",
-    category: "Flower Shop",
-    year: "2023",
-    tags: ["Front-End"],
-    tech: ["HTML", "CSS"],
-    image: "/projects/petalio.webp",
-    link: null,
   },
   {
     title: "Garage",
