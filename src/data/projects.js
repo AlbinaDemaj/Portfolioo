@@ -171,7 +171,7 @@ export const archive = [
     year: "2026",
     tags: ["Web Apps", "Dashboards"],
     tech: ["React", "Leaflet", "OpenStreetMap"],
-    image: "/projects/petalio-2026.webp",
+    image: "/projects/petalio-2026-v2.webp",
     link: "https://albinademaj.github.io/Petalio/",
   },
   {
